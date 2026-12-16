@@ -1,0 +1,4 @@
+/* Custom CSS for the Moodle app (Site admin > Mobile app > Mobile appearance > CSS).
+   Hides the "Is this content not working?" line the iPhone app puts on top of every embedded video.
+   That line only explains an iOS cookie setting, which SOMA's videos do not need. */
+.core-iframe-help { display: none !important; }
